@@ -1,17 +1,17 @@
 {
   "type": "normal",
   "fileName": "profile-glac.svg",
-  "backgroundColor": "#0E0F11",
-  "foregroundColor": "#F2EDE4",
-  "strongColor": "#FF5A1F",
-  "weakColor": "#8B8F98",
-  "radarColor": "#FF5A1F",
+  "backgroundColor": "#0E0C0B",
+  "foregroundColor": "#F1ECE4",
+  "strongColor": "#F5C44B",
+  "weakColor": "#A89E93",
+  "radarColor": "#F5C44B",
   "growingAnimation": true,
   "contribColors": [
-    "#1B1D22",
-    "#4A2618",
-    "#8A3A1D",
-    "#C94A1C",
-    "#FF5A1F"
+    "#1E1A17",
+    "#4D3B17",
+    "#806222",
+    "#B88E33",
+    "#F5C44B"
   ]
 }

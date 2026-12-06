@@ -13,7 +13,7 @@
 
 <img src="./assets/sec-01.svg" width="100%" alt="01 — Profile"/>
 
-<img src="./assets/profile.svg" width="100%" alt="I build software end to end: enterprise systems, games, and the graphics tech around them. Now: co-founder of GLAC Tinto Games with Brayan Cortés. Previously: Software Developer at ElectroHuila, Jan–Jul 2026. Education: Tecnólogo ADSO, SENA, 2024–2026. Course: Claude Code in Action, Anthropic. Based in Neiva, Colombia. Spanish native, English intermediate. Open to work: backend, full-stack, game dev — remote or relocation."/>
+<img src="./assets/profile.svg" width="100%" alt="I build software end to end: enterprise systems, games, and the graphics tech around them. Now: co-founder of GLAC Tinto Games with Brayan Cortés. Previously: Software Developer at ElectroHuila, Jan–Jul 2026. Education: Tecnólogo ADSO, SENA, 2024–2026. Course: Claude Code in Action, Anthropic. 20 years old, based in Neiva, Colombia. Spanish native, English intermediate. Open to work: backend, full-stack, game dev — remote or relocation."/>
 
 <img src="./assets/timeline.svg" width="100%" alt="2022 technical high school diploma (IPC Andrés Rosa) · 2024 SENA, software analysis and development · Jan 2026 ElectroHuila, 6 apps in production, Jenkins to Coolify · 2026 Claude Code in Action (Anthropic) · Oct 2026 co-founded GLAC Tinto Games · Nov 2026 NASA Space Apps Challenge, Blender Production MCP public, AURORA NR alpha · Now building Aurora Cero, AURORA NR and Blender Production MCP"/>
 
@@ -113,7 +113,7 @@ The first game of **[GLAC Tinto Games](https://glactintogames.com)**, the studio
 <img src="./profile-3d-contrib/profile-glac.svg" width="100%" alt="3D contribution calendar"/>
 
 <p align="center">
-  <img width="70%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=DiegoArias32&hide_border=true&background=0E0F11&ring=FF5A1F&fire=FF5A1F&currStreakLabel=F2EDE4&sideLabels=8B8F98&dates=8B8F98&currStreakNum=F2EDE4&sideNums=F2EDE4&stroke=2A2D33&border_radius=16"/>
+  <img width="70%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=DiegoArias32&hide_border=true&background=0E0C0B&ring=F5C44B&fire=F5C44B&currStreakLabel=F1ECE4&sideLabels=A89E93&dates=A89E93&currStreakNum=F1ECE4&sideNums=F1ECE4&stroke=2C2723&border_radius=16"/>
 </p>
 
 <p align="center">

@@ -30,7 +30,7 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
             dist/github-contribution-grid-snake-light.svg?palette=github-light
-            dist/github-snake-glac.svg?color_snake=#FF5A1F&color_dots=#1B1D22,#4A2618,#8A3A1D,#C94A1C,#FF5A1F&color_background=#0E0F11
+            dist/github-snake-glac.svg?color_snake=#F5C44B&color_dots=#1E1A17,#4D3B17,#806222,#B88E33,#F5C44B&color_background=#0E0C0B
       
       # Publica los archivos generados en la rama output
       - name: Push github-contribution-grid-snake.svg to the output branch
