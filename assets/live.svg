@@ -7,23 +7,23 @@
     @keyframes blink { 50% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) { .type { animation: none !important; transform: none; } .cur { animation: none; } }
   </style>
-  <rect width="1200" height="340" rx="18" fill="#0E0F11"/>
-  <rect width="1199" height="339" x=".5" y=".5" rx="18" fill="none" stroke="#2A2D33"/>
-  <path d="M1 51V18A17 17 0 0 1 18 1H1182A17 17 0 0 1 1199 18V51Z" fill="#14161A"/>
-  <line x1="0" y1="51" x2="1200" y2="51" stroke="#2A2D33"/>
-  <circle cx="34" cy="26" r="6" fill="#FF5A1F"/><circle cx="56" cy="26" r="6" fill="#2A2D33"/><circle cx="78" cy="26" r="6" fill="#2A2D33"/>
-  <text x="600" y="31" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8B8F98" text-anchor="middle" letter-spacing="2">LIVE — DIEGOARIAS32 — UPDATED 2026-12-06 UTC</text>
+  <rect width="1200" height="340" rx="18" fill="#0E0C0B"/>
+  <rect width="1199" height="339" x=".5" y=".5" rx="18" fill="none" stroke="#2C2723"/>
+  <path d="M1 51V18A17 17 0 0 1 18 1H1182A17 17 0 0 1 1199 18V51Z" fill="#181513"/>
+  <line x1="0" y1="51" x2="1200" y2="51" stroke="#2C2723"/>
+  <circle cx="34" cy="26" r="6" fill="#F5C44B"/><circle cx="56" cy="26" r="6" fill="#2C2723"/><circle cx="78" cy="26" r="6" fill="#2C2723"/>
+  <text x="600" y="31" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#A89E93" text-anchor="middle" letter-spacing="2">LIVE — DIEGOARIAS32 — UPDATED 2026-12-06 UTC</text>
   <clipPath id="c0"><rect class="type" style="animation: type 0.70s steps(20) 0.40s forwards" x="44" y="84" width="196" height="28"/></clipPath>
-  <text clip-path="url(#c0)" x="44" y="104" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#F2EDE4"><tspan fill="#FF5A1F">$</tspan> aurora-nr --latest</text>
+  <text clip-path="url(#c0)" x="44" y="104" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#F1ECE4"><tspan fill="#F5C44B">$</tspan> aurora-nr --latest</text>
   <clipPath id="c1"><rect class="type" style="animation: type 1.96s steps(56) 1.15s forwards" x="64" y="118" width="527" height="28"/></clipPath>
-  <text clip-path="url(#c1)" x="64" y="138" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#B9BDC6">v0.8.15-alpha · released 2026-12-02 · 20 public releases</text>
+  <text clip-path="url(#c1)" x="64" y="138" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#D3CCC2">v0.8.15-alpha · released 2026-12-02 · 20 public releases</text>
   <clipPath id="c2"><rect class="type" style="animation: type 0.81s steps(23) 1.90s forwards" x="44" y="152" width="224" height="28"/></clipPath>
-  <text clip-path="url(#c2)" x="44" y="172" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#F2EDE4"><tspan fill="#FF5A1F">$</tspan> blender-mcp --version</text>
+  <text clip-path="url(#c2)" x="44" y="172" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#F1ECE4"><tspan fill="#F5C44B">$</tspan> blender-mcp --version</text>
   <clipPath id="c3"><rect class="type" style="animation: type 1.26s steps(36) 2.65s forwards" x="64" y="186" width="343" height="28"/></clipPath>
-  <text clip-path="url(#c3)" x="64" y="206" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#B9BDC6">v0.10.0 · ★ 1 · last push 2026-11-09</text>
+  <text clip-path="url(#c3)" x="64" y="206" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#D3CCC2">v0.10.0 · ★ 1 · last push 2026-11-09</text>
   <clipPath id="c4"><rect class="type" style="animation: type 0.74s steps(21) 3.40s forwards" x="44" y="220" width="205" height="28"/></clipPath>
-  <text clip-path="url(#c4)" x="44" y="240" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#F2EDE4"><tspan fill="#FF5A1F">$</tspan> git log --public -1</text>
+  <text clip-path="url(#c4)" x="44" y="240" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#F1ECE4"><tspan fill="#F5C44B">$</tspan> git log --public -1</text>
   <clipPath id="c5"><rect class="type" style="animation: type 1.23s steps(35) 4.15s forwards" x="64" y="254" width="334" height="28"/></clipPath>
-  <text clip-path="url(#c5)" x="64" y="274" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#B9BDC6">aurora-actualizaciones · 2026-12-02</text>
-  <rect class="cur" x="44" y="294" width="10" height="18" fill="#FF5A1F"/>
+  <text clip-path="url(#c5)" x="64" y="274" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#D3CCC2">aurora-actualizaciones · 2026-12-02</text>
+  <rect class="cur" x="44" y="294" width="10" height="18" fill="#F5C44B"/>
 </svg>

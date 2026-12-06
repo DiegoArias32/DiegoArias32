@@ -46,9 +46,9 @@ function draw({ today, aurora, mcp, push }) {
     const chars = l.t.length;
     const dur = Math.max(0.5, chars * 0.035).toFixed(2);
     const start = (0.4 + i * 0.75).toFixed(2);
-    const color = l.k === "cmd" ? "#F2EDE4" : "#B9BDC6";
+    const color = l.k === "cmd" ? "#F1ECE4" : "#D3CCC2";
     const x = l.k === "cmd" ? 44 : 64;
-    const text = l.k === "cmd" ? `<tspan fill="#FF5A1F">$</tspan>${xml(l.t.slice(1))}` : xml(l.t);
+    const text = l.k === "cmd" ? `<tspan fill="#F5C44B">$</tspan>${xml(l.t.slice(1))}` : xml(l.t);
     return `<clipPath id="c${i}"><rect class="type" style="animation: type ${dur}s steps(${chars}) ${start}s forwards" x="${x}" y="${y - 20}" width="${(chars * 9.2 + 12).toFixed(0)}" height="28"/></clipPath>
   <text clip-path="url(#c${i})" x="${x}" y="${y}" font-family="${F_MONO}" font-size="15.5" fill="${color}">${text}</text>`;
   });
@@ -62,14 +62,14 @@ function draw({ today, aurora, mcp, push }) {
     @keyframes blink { 50% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) { .type { animation: none !important; transform: none; } .cur { animation: none; } }
   </style>
-  <rect width="1200" height="340" rx="18" fill="#0E0F11"/>
-  <rect width="1199" height="339" x=".5" y=".5" rx="18" fill="none" stroke="#2A2D33"/>
-  <path d="M1 51V18A17 17 0 0 1 18 1H1182A17 17 0 0 1 1199 18V51Z" fill="#14161A"/>
-  <line x1="0" y1="51" x2="1200" y2="51" stroke="#2A2D33"/>
-  <circle cx="34" cy="26" r="6" fill="#FF5A1F"/><circle cx="56" cy="26" r="6" fill="#2A2D33"/><circle cx="78" cy="26" r="6" fill="#2A2D33"/>
-  <text x="600" y="31" font-family="${F_MONO}" font-size="12.5" fill="#8B8F98" text-anchor="middle" letter-spacing="2">LIVE — ${xml(USER.toUpperCase())} — UPDATED ${xml(today)} UTC</text>
+  <rect width="1200" height="340" rx="18" fill="#0E0C0B"/>
+  <rect width="1199" height="339" x=".5" y=".5" rx="18" fill="none" stroke="#2C2723"/>
+  <path d="M1 51V18A17 17 0 0 1 18 1H1182A17 17 0 0 1 1199 18V51Z" fill="#181513"/>
+  <line x1="0" y1="51" x2="1200" y2="51" stroke="#2C2723"/>
+  <circle cx="34" cy="26" r="6" fill="#F5C44B"/><circle cx="56" cy="26" r="6" fill="#2C2723"/><circle cx="78" cy="26" r="6" fill="#2C2723"/>
+  <text x="600" y="31" font-family="${F_MONO}" font-size="12.5" fill="#A89E93" text-anchor="middle" letter-spacing="2">LIVE — ${xml(USER.toUpperCase())} — UPDATED ${xml(today)} UTC</text>
   ${rows.join("\n  ")}
-  <rect class="cur" x="44" y="${cursorY}" width="10" height="18" fill="#FF5A1F"/>
+  <rect class="cur" x="44" y="${cursorY}" width="10" height="18" fill="#F5C44B"/>
 </svg>
 `;
 }
