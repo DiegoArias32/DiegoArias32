@@ -29,7 +29,7 @@ jobs:
         with:
           node-version: 20
 
-      - name: Rewrite the live block
+      - name: Draw the live panel
         run: node .github/scripts/update-live.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -38,12 +38,13 @@ jobs:
       # Only commits when the data really changed, so the history stays quiet.
       - name: Commit if changed
         run: |
-          if git diff --quiet README.md; then
+          if git diff --quiet -- assets/live.svg; then
             echo "Nothing changed"
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git commit -am "chore: update live section"
+          git add assets/live.svg
+          git commit -m "chore: update live panel"
           git pull --rebase origin main
           git push

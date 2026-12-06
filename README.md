@@ -1,139 +1,78 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Diego Arias — full-stack developer, game developer, graphics"/>
+<img src="./assets/header.svg" width="100%" alt="Diego Arias — full-stack developer, game developer, graphics. Neiva, Colombia."/>
 
-<img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=22&duration=2800&pause=900&color=FF5A1F&center=true&vCenter=true&repeat=true&width=720&height=56&lines=20+years+old%2C+shipping+to+production;6+enterprise+apps+live+at+a+power+utility;Co-founder+of+GLAC+Tinto+Games;My+own+frame+generation%3A+60+%E2%86%92+120+FPS;Characters%2C+weapons+and+creatures+in+Blender"/>
-
-<p>
-  <a href="https://www.linkedin.com/in/diego-arias-654426250/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0E0F11?style=for-the-badge&logo=linkedin&logoColor=FF5A1F"/></a>
-  <a href="mailto:ariasdiego570@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0E0F11?style=for-the-badge&logo=gmail&logoColor=FF5A1F"/></a>
-  <a href="https://glactintogames.com"><img alt="GLAC Tinto Games" src="https://img.shields.io/badge/glactintogames.com-0E0F11?style=for-the-badge&logo=unrealengine&logoColor=FF5A1F"/></a>
-  <a href="https://github.com/DiegoArias32/blender-production-mcp"><img alt="Blender Production MCP" src="https://img.shields.io/badge/Blender%20MCP-0E0F11?style=for-the-badge&logo=blender&logoColor=FF5A1F"/></a>
-</p>
-
-<p>
-  <img alt="Status" src="https://img.shields.io/badge/Open%20to%20work-FF5A1F?style=flat-square&labelColor=0E0F11"/>
-  <img alt="Location" src="https://img.shields.io/badge/Neiva%2C%20Colombia-F2EDE4?style=flat-square&labelColor=0E0F11"/>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=DiegoArias32&color=FF5A1F&style=flat-square&label=profile+views"/>
-  <img alt="Claude Code in Action" src="https://img.shields.io/badge/Anthropic-Claude%20Code%20in%20Action-F2EDE4?style=flat-square&labelColor=0E0F11&logo=anthropic&logoColor=F2EDE4"/>
-</p>
+<a href="https://www.linkedin.com/in/diego-arias-654426250/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn"/></a>
+<a href="mailto:ariasdiego570@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email"/></a>
+<a href="https://glactintogames.com"><img src="./assets/btn-studio.svg" height="40" alt="glactintogames.com"/></a>
+<a href="https://github.com/DiegoArias32/blender-production-mcp"><img src="./assets/btn-mcp.svg" height="40" alt="Blender Production MCP"/></a>
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<br/>
 
-## 👋 Diego De Jesús Arias González
+<img src="./assets/sec-01.svg" width="100%" alt="01 — Profile"/>
 
-I'm **20**, based in Neiva, Colombia. I build software end to end — and lately, games and the graphics tech around them.
-
-Between January and July 2026 I built and maintained **six enterprise applications running in production** at **ElectroHuila S.A. E.S.P.**, a regional power utility — web and mobile, from database schema to CI/CD pipeline. Since October 2026 I co-run **[GLAC Tinto Games](https://glactintogames.com)**, an indie studio in Neiva, where I work across **Unreal Engine 5, C++, Blender and Substance Painter**.
-
-🔌 **Legacy data is where the real work is.** New apps talking to Oracle 19c, ERP, SIEC and payroll, and a dashboard that unifies KPIs from five databases.<br/>
-🚢 **Shipping is part of the job.** Jenkins pipelines, then I led the move to Coolify: `git push` deploys to QA and production.<br/>
-🎮 **Games are engineering too.** Frame pacing, VRAM budgets, texel density — measured on real hardware, not guessed.<br/>
-📏 **I measure before I claim.** Every number on this page comes from a real measurement.
-
-<table>
-<tr><td>🎮 <b>Now</b></td><td>Co-founder @ <a href="https://glactintogames.com">GLAC Tinto Games</a> · since Oct 2026</td></tr>
-<tr><td>💼 <b>Most recent job</b></td><td>Software Developer @ ElectroHuila S.A. E.S.P. · Jan – Jul 2026</td></tr>
-<tr><td>🎓 <b>Education</b></td><td>Tecnólogo en Análisis y Desarrollo de Software — SENA · 2024 – 2026</td></tr>
-<tr><td>🏆 <b>Course</b></td><td>Claude Code in Action — Anthropic · 2026</td></tr>
-<tr><td>🗣️ <b>Languages</b></td><td>Spanish (native) · English (intermediate)</td></tr>
-<tr><td>🌍 <b>Looking for</b></td><td>Backend / full-stack / game-dev roles — remote or relocation</td></tr>
-</table>
-
-### 🧭 The road so far
+<img src="./assets/profile.svg" width="100%" alt="I build software end to end: enterprise systems, games, and the graphics tech around them. Now: co-founder of GLAC Tinto Games with Brayan Cortés. Previously: Software Developer at ElectroHuila, Jan–Jul 2026. Education: Tecnólogo ADSO, SENA, 2024–2026. Course: Claude Code in Action, Anthropic. Based in Neiva, Colombia. Spanish native, English intermediate. Open to work: backend, full-stack, game dev — remote or relocation."/>
 
 <img src="./assets/timeline.svg" width="100%" alt="2022 technical high school diploma (IPC Andrés Rosa) · 2024 SENA, software analysis and development · Jan 2026 ElectroHuila, 6 apps in production, Jenkins to Coolify · 2026 Claude Code in Action (Anthropic) · Oct 2026 co-founded GLAC Tinto Games · Nov 2026 NASA Space Apps Challenge, Blender Production MCP public, AURORA NR alpha · Now building Aurora Cero, AURORA NR and Blender Production MCP"/>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<br/>
 
-## 🎮 Aurora Cero
+<img src="./assets/sec-02.svg" width="100%" alt="02 — Aurora Cero"/>
 
 <a href="https://glactintogames.com"><img src="./assets/aurora-cero.svg" width="100%" alt="Aurora Cero — 4-player co-op FPS in Unreal Engine 5"/></a>
 
-A 4-player co-op FPS set in a frozen world, built in **Unreal Engine 5.8** with **C++**: custom Slate menus with an auto-boot loader, **DLSS, FSR and XeSS** — each with its own frame generation — selectable at launch, and assets modelled in Blender and textured in Substance Painter. Graphics presets measured in-engine: **67.9 FPS on Low → 44.7 on Ultra** at native 1080p on an RTX 4060; upscalers add **22–32%** over native.
+<p align="center">
+  <img src="./assets/img/aurora-refugio-rayos-de-sol.jpg" width="32.6%" alt="Shelter with volumetric sun rays — Unreal Engine 5"/>
+  <img src="./assets/img/aurora-farol-y-muro-de-hielo.jpg" width="32.6%" alt="Lantern and ice wall — Unreal Engine 5"/>
+  <img src="./assets/img/aurora-contraluz-entre-troncos.jpg" width="32.6%" alt="Backlight through the forest — Unreal Engine 5"/>
+</p>
 
-<table>
-<tr>
-<td width="33%"><img src="./assets/img/aurora-refugio-rayos-de-sol.jpg" alt="Shelter with sun rays — Unreal Engine 5"/></td>
-<td width="33%"><img src="./assets/img/aurora-farol-y-muro-de-hielo.jpg" alt="Lantern and ice wall — Unreal Engine 5"/></td>
-<td width="33%"><img src="./assets/img/aurora-contraluz-entre-troncos.jpg" alt="Backlight between trees — Unreal Engine 5"/></td>
-</tr>
-<tr>
-<td align="center"><sub>Shelter, volumetric light</sub></td>
-<td align="center"><sub>Lantern and ice wall</sub></td>
-<td align="center"><sub>Backlight through the forest</sub></td>
-</tr>
-</table>
+The first game of **[GLAC Tinto Games](https://glactintogames.com)**, the studio I co-founded with **[Brayan Cortés](https://github.com/brayancortes22)**. A 4-player co-op FPS in **Unreal Engine 5.8** and **C++**: custom Slate menus with an auto-boot loader, **DLSS, FSR and XeSS** — each with its own frame generation — selectable at launch, and assets modelled in Blender and textured in Substance Painter. Measured in-engine at native 1080p on an RTX 4060: **67.9 FPS on Low → 44.7 on Ultra**; upscalers add **22–32%**.
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<br/>
 
-## 🧱 3D — characters, weapons, creatures
+<img src="./assets/sec-03.svg" width="100%" alt="03 — 3D art"/>
 
-<img src="./assets/showcase-3d.svg" width="100%" alt="3D work: Elena, Glacier Titan, minigun, drum shotgun and medkit"/>
+<img src="./assets/showcase-3d.svg" width="100%" alt="3D work: Elena, Glacier Titan, minigun, drum shotgun and C.O.R.E. medkit"/>
 
-**How I build a character — Elena, the playable lead.** Sculpt and retopology, a skin painted in Substance Painter with micro-relief, hair, and full tactical gear, all rendered in Blender with Cycles + OptiX.
+<p align="center">
+  <img src="./assets/img/elena-full.jpg" width="32.6%" alt="Elena — final model, full body"/>
+  <img src="./assets/img/elena-shotgun.jpg" width="32.6%" alt="Elena holding the drum shotgun"/>
+  <img src="./assets/img/elena-gear.jpg" width="32.6%" alt="Elena — fabric, webbing and medkit materials"/>
+</p>
 
-<table>
-<tr>
-<td width="33%"><img src="./assets/img/elena-full.jpg" alt="Elena — full body"/></td>
-<td width="33%"><img src="./assets/img/elena-shotgun.jpg" alt="Elena holding the drum shotgun"/></td>
-<td width="33%"><img src="./assets/img/elena-gear.jpg" alt="Elena — gear and materials close-up"/></td>
-</tr>
-<tr>
-<td align="center"><sub>Final model</sub></td>
-<td align="center"><sub>Weapon grip, ready for animation</sub></td>
-<td align="center"><sub>Materials: fabric, webbing, medkit</sub></td>
-</tr>
-</table>
-
-**How I build a weapon — the minigun.** A reference sheet first, then the model is matched against it view by view, and finally textured in Substance Painter.
+**Characters — Elena, the playable lead.** Sculpt and retopology, a skin painted in Substance Painter with micro-relief, hair, and full tactical gear, rendered in Blender with Cycles + OptiX.
 
 <img src="./assets/img/minigun-reference-vs-model.jpg" width="100%" alt="Minigun: reference sheet against the textured model"/>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+**Weapons — the minigun.** A reference sheet first, then the model is matched against it view by view, and finally textured in Substance Painter.
 
-## 🏭 ElectroHuila — six applications in production
+<br/>
 
-> **Live systems** at a regional power utility · built end to end, from schema to deploy.
-> *Private company repositories — happy to walk through the architecture or share a code sample on request.*
+<img src="./assets/sec-04.svg" width="100%" alt="04 — ElectroHuila"/>
 
-<table>
-<tr><th align="left">Application</th><th align="left">What it does</th></tr>
-<tr><td>📅 <b>PQR Scheduling</b></td><td>Customer appointment booking with real-time notifications over WhatsApp, email and SignalR, plus QR-code check-in</td></tr>
-<tr><td>🗺️ <b>ServiCampo</b></td><td>Offline-first Flutter app for managing electrical easements in the field — satellite maps, photo capture, automatic Oracle sync when the signal comes back</td></tr>
-<tr><td>📊 <b>Indicadores Gerenciales</b></td><td>Executive dashboard consolidating KPIs from five databases (commercial, technical, HR, quality, finance)</td></tr>
-<tr><td>📄 <b>Actas</b></td><td>Automates contractual and pre-contractual paperwork, cutting document turnaround time</td></tr>
-<tr><td>🏢 <b>Corporate Intranet</b></td><td>Portal launching 27+ internal applications, with news and integrated management system</td></tr>
-<!-- TODO: the text says six applications and this table lists five — add the sixth here:
-<tr><td>🔧 <b>Name</b></td><td>What it does</td></tr>
--->
-</table>
+<img src="./assets/electrohuila.svg" width="100%" alt="ElectroHuila S.A. E.S.P., Jan–Jul 2026: six enterprise applications in production. PQR Scheduling: appointments with WhatsApp, email and SignalR notifications and QR check-in. ServiCampo: offline-first Flutter field app with Oracle sync. Indicadores Gerenciales: executive KPIs from five databases. Actas: contract paperwork automation. Corporate Intranet: portal for 27+ internal apps. Stack: Laravel, .NET, Next.js, Flutter, Oracle 19c, SQL Server, PostgreSQL, MySQL, JWT and RBAC, Jenkins then Coolify."/>
+
+<!-- TODO: the panel says six applications and shows five — add the sixth in build_panels.py (electrohuila tiles). -->
+
+<br/>
+
+<img src="./assets/sec-05.svg" width="100%" alt="05 — Projects"/>
 
 <p align="center">
-<img alt="Stack" src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,react,nextjs,flutter,dart,ts,docker,jenkins,oracle&theme=dark&perline=12"/>
-</p>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-## 🚀 Projects
-
-<p align="center">
-  <a href="https://github.com/DiegoArias32/aurora-actualizaciones/releases/latest"><img src="./assets/card-aurora-nr.svg" width="49%" alt="AURORA Neural Rendering"/></a>
-  <a href="https://github.com/DiegoArias32/blender-production-mcp"><img src="./assets/card-blender-mcp.svg" width="49%" alt="Blender Production MCP"/></a>
+  <a href="https://github.com/DiegoArias32/aurora-actualizaciones/releases/latest"><img src="./assets/card-aurora-nr.svg" width="49%" alt="AURORA Neural Rendering — frame generation for PC games"/></a>
+  <a href="https://github.com/DiegoArias32/blender-production-mcp"><img src="./assets/card-blender-mcp.svg" width="49%" alt="Blender Production MCP — open source, MIT"/></a>
 </p>
 <p align="center">
-  <a href="https://glactintogames.com"><img src="./assets/card-glac-web.svg" width="49%" alt="glactintogames.com — GLAC Tinto Games studio website"/></a>
-  <img src="./assets/card-nasa.svg" width="49%" alt="NASA Earth Trend Detective — NASA Space Apps Challenge 2026"/>
+  <a href="https://glactintogames.com"><img src="./assets/card-glac-web.svg" width="49%" alt="glactintogames.com — studio website"/></a>
+  <a href="https://nasa-earth-trend-detective.vercel.app/"><img src="./assets/card-nasa.svg" width="49%" alt="NASA Earth Trend Detective — NASA Space Apps Challenge 2026"/></a>
 </p>
 
-<p align="center">
-  <img alt="AURORA NR release" src="https://img.shields.io/github/v/release/DiegoArias32/aurora-actualizaciones?include_prereleases&label=AURORA%20NR&style=flat-square&color=FF5A1F&labelColor=0E0F11"/>
-  <img alt="Blender MCP release" src="https://img.shields.io/github/v/tag/DiegoArias32/blender-production-mcp?sort=semver&label=Blender%20MCP&style=flat-square&color=F2EDE4&labelColor=0E0F11"/>
-  <img alt="Blender MCP stars" src="https://img.shields.io/github/stars/DiegoArias32/blender-production-mcp?style=flat-square&color=F2EDE4&labelColor=0E0F11"/>
-  <img alt="glactintogames.com" src="https://img.shields.io/website?url=https%3A%2F%2Fglactintogames.com&label=glactintogames.com&style=flat-square&labelColor=0E0F11&up_color=FF5A1F"/>
-</p>
+<a href="https://nasa-earth-trend-detective.vercel.app/"><img src="./assets/img/nasa-earth-trend-detective.jpg" width="100%" alt="NASA Earth Trend Detective — 3D globe with real NASA data"/></a>
+
+<p align="center"><sub><b><a href="https://nasa-earth-trend-detective.vercel.app/">NASA Earth Trend Detective</a></b> — live · NASA Space Apps Challenge 2026, with Brayan Cortés</sub></p>
 
 <details>
 <summary><b>More on each project</b></summary>
@@ -145,96 +84,53 @@ A 4-player co-op FPS set in a frozen world, built in **Unreal Engine 5.8** with 
 
 **🌐 glactintogames.com** — the studio's home: React 19, Vite, Tailwind 4 and TypeScript, with a Three.js viewer for four of our game assets (GLB). Deployed on Vercel with a custom domain; a QA run over 14 routes at 4 screen widths came back with 0 failures.
 
-**🌍 NASA Earth Trend Detective** — team project for the **NASA Space Apps Challenge 2026**. Real NASA MERRA-2 temperature, precipitation, evaporation and soil moisture (1981–2025), Mann-Kendall trend tests at 95% over the whole grid, and a React 19 + Three.js globe reworked to stay usable on machines without a graphics card.
+**🌍 NASA Earth Trend Detective** — built for the **NASA Space Apps Challenge 2026** with Brayan Cortés. Real NASA MERRA-2 temperature, precipitation, evaporation and soil moisture (1981–2025), Mann-Kendall trend tests at 95% over the whole grid, and a React 19 + Three.js globe reworked to stay usable on machines without a graphics card.
 
 </details>
 
-### 🧰 More things I've built
+<img src="./assets/more.svg" width="100%" alt="More things built: CarBeat (collaborative car jukebox, led v2.0), BSCL AI Studio (VS Code coding assistant, v1.2.0 audit, tests 0 to 263), Surco (Electron music player), AI video pipelines (Remotion, SAM2, Whisper, ffmpeg), 3D-printable molds from Blender scripts."/>
 
-<table>
-<tr><td>🚗 <b>CarBeat</b></td><td>Collaborative car jukebox — the car plays, passengers request and vote from their phones. I led v2.0: new sync protocol, Upstash Redis relay, Android app with Capacitor 8, 40 tests.</td></tr>
-<tr><td>🧠 <b>BSCL AI Studio</b></td><td>Multi-agent coding assistant for VS Code. I ran the v1.2.0 audit and redesign: 131 confirmed findings, tests from 0 to 263.</td></tr>
-<tr><td>🎵 <b>Surco</b></td><td>Desktop music player: Electron + a local Node server, Audius, official YouTube embeds and local files — no framework, no build step.</td></tr>
-<tr><td>🎬 <b>AI video pipelines</b></td><td>Remotion + SAM2 + Whisper + ffmpeg (NVENC): a mockumentary with fourth-wall background blur, and ads made with Veo 3.1. Voice cleanup measured at 16.2 → 36.8 dB separation.</td></tr>
-<tr><td>🧱 <b>3D-printable molds</b></td><td>Molds for concrete wall panels, generated by Blender Python scripts and exported to STL.</td></tr>
-</table>
+<p align="center"><sub><a href="https://github.com/brayancortes22/carbeat">CarBeat</a> and <a href="https://github.com/brayancortes22/bscl-ai-studio">BSCL AI Studio</a> are Brayan's projects — I led CarBeat v2.0 and the BSCL AI Studio v1.2.0 audit and redesign.</sub></p>
 
-### 📡 Live
+<br/>
 
-<!-- LIVE:START -->
-<table>
-<tr><td>⚡ <b>AURORA Neural Rendering</b></td><td>Latest alpha <code>v0.8.15-alpha</code> · 2026-12-02 · 20 public releases</td></tr>
-<tr><td>🧩 <b>Blender Production MCP</b></td><td>Version <code>v0.10.0</code> · ★ 1 · last push 2026-11-09</td></tr>
-<tr><td>🛰️ <b>Latest public push</b></td><td><a href="https://github.com/DiegoArias32/aurora-actualizaciones">aurora-actualizaciones</a> · 2026-12-02</td></tr>
-</table>
+<img src="./assets/sec-06.svg" width="100%" alt="06 — Stack"/>
 
-<sub>This block rewrites itself every 6 hours with GitHub Actions — <code>.github/scripts/update-live.mjs</code></sub>
-<!-- LIVE:END -->
+<img src="./assets/stack.svg" width="100%" alt="Stack — backend: C#, .NET, PHP, Laravel, Node.js, Python, Java; frontend and mobile: React, Next.js, TypeScript, Tailwind, Three.js, Flutter; games and 3D: C++, Unreal Engine 5, Direct3D 11, Blender, Substance Painter, ZBrush; data: Oracle 19c, SQL Server, PostgreSQL, MySQL, Redis, DuckDB; DevOps and AI: Docker, Jenkins, Coolify, GitHub Actions, Claude Code, MCP."/>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<br/>
 
-## 🛠️ Stack
+<img src="./assets/sec-07.svg" width="100%" alt="07 — Live"/>
 
-<div align="center">
+<img src="./assets/live.svg" width="100%" alt="Live panel redrawn every 6 hours by GitHub Actions with the latest AURORA NR release, the Blender Production MCP version and the latest public push."/>
 
-**Backend** <br/>
-<img src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,nodejs,py,java,spring&theme=dark&perline=8"/>
+<p align="center"><sub>Redrawn every 6 hours by a GitHub Action — <code>.github/scripts/update-live.mjs</code></sub></p>
 
-**Frontend & mobile** <br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,threejs,vite,flutter,dart&theme=dark&perline=9"/>
+<br/>
 
-**Games, graphics & 3D** <br/>
-<img src="https://skillicons.dev/icons?i=cpp,unreal,blender&theme=dark"/>
-<img alt="Direct3D" src="https://img.shields.io/badge/Direct3D%2011-0E0F11?style=for-the-badge&logo=windows&logoColor=FF5A1F"/>
-<img alt="Substance 3D Painter" src="https://img.shields.io/badge/Substance%20Painter-0E0F11?style=for-the-badge&logo=adobe&logoColor=FF5A1F"/>
-<img alt="ZBrush" src="https://img.shields.io/badge/ZBrush-0E0F11?style=for-the-badge&logoColor=FF5A1F"/>
+<img src="./assets/sec-08.svg" width="100%" alt="08 — Activity"/>
 
-**Data** <br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark"/>
-<img alt="Oracle" src="https://img.shields.io/badge/Oracle%2019c-0E0F11?style=for-the-badge&logo=oracle&logoColor=FF5A1F"/>
-<img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-0E0F11?style=for-the-badge&logoColor=FF5A1F"/>
+<img src="./profile-3d-contrib/profile-glac.svg" width="100%" alt="3D contribution calendar"/>
 
-**DevOps & AI** <br/>
-<img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions,git,linux,nginx&theme=dark&perline=6"/>
-<img alt="Coolify" src="https://img.shields.io/badge/Coolify-0E0F11?style=for-the-badge&logoColor=FF5A1F"/>
-<img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-0E0F11?style=for-the-badge&logo=anthropic&logoColor=FF5A1F"/>
-<img alt="MCP" src="https://img.shields.io/badge/MCP%20servers-0E0F11?style=for-the-badge&logoColor=FF5A1F"/>
+<p align="center">
+  <img width="70%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=DiegoArias32&hide_border=true&background=0E0F11&ring=FF5A1F&fire=FF5A1F&currStreakLabel=F2EDE4&sideLabels=8B8F98&dates=8B8F98&currStreakNum=F2EDE4&sideNums=F2EDE4&stroke=2A2D33&border_radius=16"/>
+</p>
 
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-## 📊 Activity
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DiegoArias32/DiegoArias32/output/github-snake-glac.svg" width="100%" alt="Snake eating my contributions"/>
+</p>
 
 <div align="center">
 
-<img width="49%" alt="Streak" src="https://streak-stats.demolab.com?user=DiegoArias32&hide_border=true&background=0E0F11&ring=FF5A1F&fire=FF5A1F&currStreakLabel=F2EDE4&sideLabels=8B8F98&dates=8B8F98&currStreakNum=F2EDE4&sideNums=F2EDE4&stroke=2A2D33&border_radius=16"/>
-<img width="49%" alt="Most used languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DiegoArias32&theme=github_dark"/>
-
-<img width="98%" alt="3D contribution calendar" src="./profile-3d-contrib/profile-night-view.svg"/>
-
-</div>
-
-> 💡 Most of my production work lives in private and company repositories, so these numbers don't tell the whole story. Ask me about the architecture instead — I'd rather talk through a design decision than a commit count.
-
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-<div align="center">
+**Most of my production work lives in private and company repositories.**<br/>
+Ask me about the architecture — I'd rather talk through a design decision than a commit count.
 
-## 🤝 Let's talk
+<br/>
 
-**Open to backend, full-stack and game-dev roles — remote or relocation, worldwide.**
-
-<a href="https://www.linkedin.com/in/diego-arias-654426250/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0E0F11?style=for-the-badge&logo=linkedin&logoColor=FF5A1F"/></a>
-<a href="mailto:ariasdiego570@gmail.com"><img alt="Email" src="https://img.shields.io/badge/ariasdiego570@gmail.com-0E0F11?style=for-the-badge&logo=gmail&logoColor=FF5A1F"/></a>
-<a href="https://glactintogames.com"><img alt="GLAC Tinto Games" src="https://img.shields.io/badge/glactintogames.com-0E0F11?style=for-the-badge&logo=unrealengine&logoColor=FF5A1F"/></a>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiegoArias32/DiegoArias32/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiegoArias32/DiegoArias32/output/github-contribution-grid-snake.svg"/>
-  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/DiegoArias32/DiegoArias32/output/github-contribution-grid-snake-dark.svg"/>
-</picture>
+<a href="https://www.linkedin.com/in/diego-arias-654426250/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn"/></a>
+<a href="mailto:ariasdiego570@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email"/></a>
+<a href="https://glactintogames.com"><img src="./assets/btn-studio.svg" height="40" alt="glactintogames.com"/></a>
 
 </div>

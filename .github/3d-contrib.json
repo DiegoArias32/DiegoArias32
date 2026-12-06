@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-glac.svg",
+  "backgroundColor": "#0E0F11",
+  "foregroundColor": "#F2EDE4",
+  "strongColor": "#FF5A1F",
+  "weakColor": "#8B8F98",
+  "radarColor": "#FF5A1F",
+  "growingAnimation": true,
+  "contribColors": [
+    "#1B1D22",
+    "#4A2618",
+    "#8A3A1D",
+    "#C94A1C",
+    "#FF5A1F"
+  ]
+}
