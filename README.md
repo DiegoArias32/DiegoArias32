@@ -3,7 +3,7 @@
 <img src="./assets/header.svg?v=7" width="100%" alt="Diego Arias — full-stack developer, game developer, graphics. Neiva, Colombia."/>
 
 <a href="https://www.linkedin.com/in/diego-arias-654426250/"><img src="./assets/btn-linkedin.svg?v=7" height="40" alt="LinkedIn"/></a>
-<a href="mailto:ariasdiego570@glactintogames.com"><img src="./assets/btn-email.svg?v=7" height="40" alt="Email"/></a>
+<a href="mailto:diego@glactintogames.com"><img src="./assets/btn-email.svg?v=7" height="40" alt="Email"/></a>
 <a href="https://glactintogames.com"><img src="./assets/btn-studio.svg?v=7" height="40" alt="glactintogames.com"/></a>
 <a href="https://github.com/DiegoArias32/blender-production-mcp"><img src="./assets/btn-mcp.svg?v=7" height="40" alt="Blender Production MCP"/></a>
 
@@ -128,7 +128,7 @@ Ask me about the architecture — I'd rather talk through a design decision than
 <br/>
 
 <a href="https://www.linkedin.com/in/diego-arias-654426250/"><img src="./assets/btn-linkedin.svg?v=7" height="40" alt="LinkedIn"/></a>
-<a href="mailto:ariasdiego570@glactintogames.com"><img src="./assets/btn-email.svg?v=7" height="40" alt="Email"/></a>
+<a href="mailto:diego@glactintogames.com"><img src="./assets/btn-email.svg?v=7" height="40" alt="Email"/></a>
 <a href="https://glactintogames.com"><img src="./assets/btn-studio.svg?v=7" height="40" alt="glactintogames.com"/></a>
 
 </div>
