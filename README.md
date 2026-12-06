@@ -44,7 +44,7 @@ Between January and July 2026 I built and maintained **six enterprise applicatio
 
 ### 🧭 The road so far
 
-<img src="./assets/timeline.svg" width="100%" alt="2022 technical high school diploma (IPC Andrés Rosa) · 2024 SENA, software analysis and development · Jan 2026 ElectroHuila, 6 apps in production, Jenkins to Coolify · 2026 Claude Code in Action (Anthropic) · Oct 2026 co-founded GLAC Tinto Games · Nov 2026 NASA Space Apps Challenge, Blender Production MCP public, AURORA NR alpha · Now building Aurora Cero, AURORA NR and Electro IA"/>
+<img src="./assets/timeline.svg" width="100%" alt="2022 technical high school diploma (IPC Andrés Rosa) · 2024 SENA, software analysis and development · Jan 2026 ElectroHuila, 6 apps in production, Jenkins to Coolify · 2026 Claude Code in Action (Anthropic) · Oct 2026 co-founded GLAC Tinto Games · Nov 2026 NASA Space Apps Challenge, Blender Production MCP public, AURORA NR alpha · Now building Aurora Cero, AURORA NR and Blender Production MCP"/>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -124,7 +124,7 @@ A 4-player co-op FPS set in a frozen world, built in **Unreal Engine 5.8** with 
   <a href="https://github.com/DiegoArias32/blender-production-mcp"><img src="./assets/card-blender-mcp.svg" width="49%" alt="Blender Production MCP"/></a>
 </p>
 <p align="center">
-  <img src="./assets/card-electro-ia.svg" width="49%" alt="Electro IA"/>
+  <a href="https://glactintogames.com"><img src="./assets/card-glac-web.svg" width="49%" alt="glactintogames.com — GLAC Tinto Games studio website"/></a>
   <img src="./assets/card-nasa.svg" width="49%" alt="NASA Earth Trend Detective — NASA Space Apps Challenge 2026"/>
 </p>
 
@@ -143,7 +143,7 @@ A 4-player co-op FPS set in a frozen world, built in **Unreal Engine 5.8** with 
 
 **🧩 Blender Production MCP** — a production layer that lets Codex, Claude, Gemini CLI and other MCP clients drive Blender safely: **319 MCP tools** for characters, rigs, animation QA, game meshes, PBR materials and multi-character cinematics. Every change happens on a checkpointed candidate, gets measured and rendered for review, and only then is accepted. MIT.
 
-**🤖 Electro IA** — a ChatGPT-style product: hybrid retrieval over pgvector (HNSW similarity 72% + lexical 25% + recency 3%) on PDFs, text and GitHub repos; Claude, GPT, Gemini and local Ollama behind the Vercel AI SDK; intent routing across 11 categories with Tavily web search; OCR with Tesseract.js; Clerk, Stripe Free/Pro, token metering, Upstash rate limiting, Langfuse + Sentry. Turborepo with Next.js 15, Hono, Drizzle and Neon.
+**🌐 glactintogames.com** — the studio's home: React 19, Vite, Tailwind 4 and TypeScript, with a Three.js viewer for four of our game assets (GLB). Deployed on Vercel with a custom domain; a QA run over 14 routes at 4 screen widths came back with 0 failures.
 
 **🌍 NASA Earth Trend Detective** — team project for the **NASA Space Apps Challenge 2026**. Real NASA MERRA-2 temperature, precipitation, evaporation and soil moisture (1981–2025), Mann-Kendall trend tests at 95% over the whole grid, and a React 19 + Three.js globe reworked to stay usable on machines without a graphics card.
 
@@ -152,7 +152,6 @@ A 4-player co-op FPS set in a frozen world, built in **Unreal Engine 5.8** with 
 ### 🧰 More things I've built
 
 <table>
-<tr><td>🌐 <b><a href="https://glactintogames.com">glactintogames.com</a></b></td><td>The studio site: React 19, Vite, Tailwind 4 and TypeScript, with a Three.js viewer for our game assets. Vercel + custom domain.</td></tr>
 <tr><td>🚗 <b>CarBeat</b></td><td>Collaborative car jukebox — the car plays, passengers request and vote from their phones. I led v2.0: new sync protocol, Upstash Redis relay, Android app with Capacitor 8, 40 tests.</td></tr>
 <tr><td>🧠 <b>BSCL AI Studio</b></td><td>Multi-agent coding assistant for VS Code. I ran the v1.2.0 audit and redesign: 131 confirmed findings, tests from 0 to 263.</td></tr>
 <tr><td>🎵 <b>Surco</b></td><td>Desktop music player: Electron + a local Node server, Audius, official YouTube embeds and local files — no framework, no build step.</td></tr>
