@@ -130,7 +130,7 @@ A 4-player co-op FPS set in a frozen world, built in **Unreal Engine 5.8** with 
 
 <p align="center">
   <img alt="AURORA NR release" src="https://img.shields.io/github/v/release/DiegoArias32/aurora-actualizaciones?include_prereleases&label=AURORA%20NR&style=flat-square&color=FF5A1F&labelColor=0E0F11"/>
-  <img alt="Blender MCP release" src="https://img.shields.io/github/v/release/DiegoArias32/blender-production-mcp?label=Blender%20MCP&style=flat-square&color=F2EDE4&labelColor=0E0F11"/>
+  <img alt="Blender MCP release" src="https://img.shields.io/github/v/tag/DiegoArias32/blender-production-mcp?sort=semver&label=Blender%20MCP&style=flat-square&color=F2EDE4&labelColor=0E0F11"/>
   <img alt="Blender MCP stars" src="https://img.shields.io/github/stars/DiegoArias32/blender-production-mcp?style=flat-square&color=F2EDE4&labelColor=0E0F11"/>
   <img alt="glactintogames.com" src="https://img.shields.io/website?url=https%3A%2F%2Fglactintogames.com&label=glactintogames.com&style=flat-square&labelColor=0E0F11&up_color=FF5A1F"/>
 </p>
@@ -165,7 +165,7 @@ A 4-player co-op FPS set in a frozen world, built in **Unreal Engine 5.8** with 
 <!-- LIVE:START -->
 <table>
 <tr><td>⚡ <b>AURORA Neural Rendering</b></td><td>Latest alpha <code>v0.8.15-alpha</code> · 2026-12-02 · 20 public releases</td></tr>
-<tr><td>🧩 <b>Blender Production MCP</b></td><td>Release <code>v0.9.0</code> · ★ 1 · last push 2026-11-09</td></tr>
+<tr><td>🧩 <b>Blender Production MCP</b></td><td>Version <code>v0.10.0</code> · ★ 1 · last push 2026-11-09</td></tr>
 <tr><td>🛰️ <b>Latest public push</b></td><td><a href="https://github.com/DiegoArias32/aurora-actualizaciones">aurora-actualizaciones</a> · 2026-12-02</td></tr>
 </table>
 

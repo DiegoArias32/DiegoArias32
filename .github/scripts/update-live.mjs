@@ -23,20 +23,23 @@ async function gh(path) {
 const day = (iso) => (iso ? iso.slice(0, 10) : "—");
 
 async function main() {
-  const [auroraReleases, mcpRepo, mcpReleases, repos] = await Promise.all([
+  const [auroraReleases, mcpRepo, mcpTags, repos] = await Promise.all([
     gh(`/repos/${USER}/aurora-actualizaciones/releases?per_page=100`),
     gh(`/repos/${USER}/blender-production-mcp`),
-    gh(`/repos/${USER}/blender-production-mcp/releases?per_page=1`),
+    gh(`/repos/${USER}/blender-production-mcp/tags?per_page=100`),
     gh(`/users/${USER}/repos?sort=pushed&per_page=100`),
   ]);
 
   const aurora = auroraReleases[0];
-  const mcp = mcpReleases[0];
+  // Blender MCP publishes versions as git tags (not every tag has a GitHub Release): take the highest semver.
+  const semver = (n) => (n.match(/\d+/g) || []).map(Number);
+  const cmp = (a, b) => { const x = semver(a), y = semver(b); for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) - (y[i] || 0); return 0; };
+  const mcpVersion = mcpTags.map((t) => t.name).sort(cmp).pop();
   const lastPush = repos.filter((r) => !r.fork && r.name !== USER)[0];
 
   const rows = [
     `<tr><td>⚡ <b>AURORA Neural Rendering</b></td><td>Latest alpha <code>${aurora?.tag_name ?? "—"}</code> · ${day(aurora?.published_at)} · ${auroraReleases.length} public releases</td></tr>`,
-    `<tr><td>🧩 <b>Blender Production MCP</b></td><td>Release <code>${mcp?.tag_name ?? "—"}</code> · ★ ${mcpRepo.stargazers_count} · last push ${day(mcpRepo.pushed_at)}</td></tr>`,
+    `<tr><td>🧩 <b>Blender Production MCP</b></td><td>Version <code>${mcpVersion ?? "—"}</code> · ★ ${mcpRepo.stargazers_count} · last push ${day(mcpRepo.pushed_at)}</td></tr>`,
     `<tr><td>🛰️ <b>Latest public push</b></td><td><a href="${lastPush.html_url}">${lastPush.name}</a> · ${day(lastPush.pushed_at)}</td></tr>`,
   ];
 
