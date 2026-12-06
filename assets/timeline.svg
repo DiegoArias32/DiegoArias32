@@ -36,7 +36,7 @@
       <circle class="" cx="450" cy="140" r="3" fill="#F1ECE4"/>
       <text x="450" y="56" class="mono" font-size="12" fill="#F5C44B" text-anchor="middle" letter-spacing="2">JAN 2026</text>
       <text x="450" y="78" class="cond" font-size="19" font-weight="700" fill="#F1ECE4" text-anchor="middle" letter-spacing="1">ELECTROHUILA</text>
-      <text x="450" y="96" class="sans" font-size="12" fill="#A89E93" text-anchor="middle">6 apps in production</text>
+      <text x="450" y="96" class="sans" font-size="12" fill="#A89E93" text-anchor="middle">5 apps in production</text>
       <text x="450" y="112" class="sans" font-size="12" fill="#A89E93" text-anchor="middle">Jenkins → Coolify</text>
     </g><g class="st" style="animation-delay:3.86s">
       <line x1="605" y1="156" x2="605" y2="140" stroke="#2C2723"/>
