@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 284" width="1200" height="284" role="img" aria-label="More things built: CarBeat, BSCL AI Studio, Surco, AI video pipelines, 3D-printable molds.">
+  <title>More things built: CarBeat, BSCL AI Studio, Surco, AI video pipelines, 3D-printable molds.</title>
+  <defs><linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#FF5A1F" stop-opacity="0"/><stop offset=".5" stop-color="#FF5A1F"/><stop offset="1" stop-color="#FF5A1F" stop-opacity="0"/></linearGradient></defs>
+  <style>.cond { font-family: 'Bahnschrift','Barlow Condensed','Avenir Next Condensed','Arial Narrow','DejaVu Sans Condensed',sans-serif; } .mono { font-family: 'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace; } .sans { font-family: 'Segoe UI','Helvetica Neue',Ubuntu,'DejaVu Sans',Arial,sans-serif; }
+    .in { opacity: 0; animation: in .7s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .pulse { animation: pulse 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 50% { transform: scale(2.4); opacity: .2; } }
+    .scan { animation: scan 7s ease-in-out infinite; }
+    @keyframes scan { 0% { transform: translateX(-320px); } 100% { transform: translateX(1200px); } }
+    @media (prefers-reduced-motion: reduce) { .in, .pulse, .scan { animation: none; opacity: 1; } }
+    </style>
+  <rect width="1200" height="284" rx="18" fill="#0E0F11"/>
+  <rect width="1199" height="283" x=".5" y=".5" rx="18" fill="none" stroke="#2A2D33"/>
+  <g class="in" style="animation-delay:0.10s">
+      <rect x="40" y="40" width="214" height="204" rx="12" fill="#14161A" stroke="#2A2D33"/>
+      <text x="58" y="76" class="cond" font-size="21" font-weight="700" fill="#F2EDE4" letter-spacing="1">CARBEAT</text>
+      <text x="58" y="108" class="sans" font-size="13.5" fill="#B9BDC6">Collaborative car jukebox.</text><text x="58" y="130" class="sans" font-size="13.5" fill="#B9BDC6">Led v2.0: sync protocol,</text><text x="58" y="152" class="sans" font-size="13.5" fill="#B9BDC6">Redis relay, Android app.</text>
+      <line x1="58" y1="190" x2="236" y2="190" stroke="#2A2D33"/>
+      <text x="58" y="218" class="mono" font-size="11.5" fill="#FF5A1F" letter-spacing="1.5">40 TESTS</text>
+    </g><g class="in" style="animation-delay:0.20s">
+      <rect x="266" y="40" width="214" height="204" rx="12" fill="#14161A" stroke="#2A2D33"/>
+      <text x="284" y="76" class="cond" font-size="21" font-weight="700" fill="#F2EDE4" letter-spacing="1">BSCL AI STUDIO</text>
+      <text x="284" y="108" class="sans" font-size="13.5" fill="#B9BDC6">Multi-agent coding</text><text x="284" y="130" class="sans" font-size="13.5" fill="#B9BDC6">assistant for VS Code.</text><text x="284" y="152" class="sans" font-size="13.5" fill="#B9BDC6">v1.2.0 audit + redesign.</text>
+      <line x1="284" y1="190" x2="462" y2="190" stroke="#2A2D33"/>
+      <text x="284" y="218" class="mono" font-size="11.5" fill="#FF5A1F" letter-spacing="1.5">0 → 263 TESTS</text>
+    </g><g class="in" style="animation-delay:0.30s">
+      <rect x="492" y="40" width="214" height="204" rx="12" fill="#14161A" stroke="#2A2D33"/>
+      <text x="510" y="76" class="cond" font-size="21" font-weight="700" fill="#F2EDE4" letter-spacing="1">SURCO</text>
+      <text x="510" y="108" class="sans" font-size="13.5" fill="#B9BDC6">Desktop music player:</text><text x="510" y="130" class="sans" font-size="13.5" fill="#B9BDC6">Electron + local Node,</text><text x="510" y="152" class="sans" font-size="13.5" fill="#B9BDC6">no framework, no build.</text>
+      <line x1="510" y1="190" x2="688" y2="190" stroke="#2A2D33"/>
+      <text x="510" y="218" class="mono" font-size="11.5" fill="#FF5A1F" letter-spacing="1.5">ELECTRON</text>
+    </g><g class="in" style="animation-delay:0.40s">
+      <rect x="718" y="40" width="214" height="204" rx="12" fill="#14161A" stroke="#2A2D33"/>
+      <text x="736" y="76" class="cond" font-size="21" font-weight="700" fill="#F2EDE4" letter-spacing="1">AI VIDEO</text>
+      <text x="736" y="108" class="sans" font-size="13.5" fill="#B9BDC6">Remotion + SAM2 + Whisper</text><text x="736" y="130" class="sans" font-size="13.5" fill="#B9BDC6">+ ffmpeg (NVENC): a</text><text x="736" y="152" class="sans" font-size="13.5" fill="#B9BDC6">mockumentary, Veo ads.</text>
+      <line x1="736" y1="190" x2="914" y2="190" stroke="#2A2D33"/>
+      <text x="736" y="218" class="mono" font-size="11.5" fill="#FF5A1F" letter-spacing="1.5">16.2 → 36.8 dB</text>
+    </g><g class="in" style="animation-delay:0.50s">
+      <rect x="944" y="40" width="214" height="204" rx="12" fill="#14161A" stroke="#2A2D33"/>
+      <text x="962" y="76" class="cond" font-size="21" font-weight="700" fill="#F2EDE4" letter-spacing="1">3D MOLDS</text>
+      <text x="962" y="108" class="sans" font-size="13.5" fill="#B9BDC6">Concrete wall-panel</text><text x="962" y="130" class="sans" font-size="13.5" fill="#B9BDC6">molds from Blender</text><text x="962" y="152" class="sans" font-size="13.5" fill="#B9BDC6">Python scripts → STL.</text>
+      <line x1="962" y1="190" x2="1140" y2="190" stroke="#2A2D33"/>
+      <text x="962" y="218" class="mono" font-size="11.5" fill="#FF5A1F" letter-spacing="1.5">BLENDER · STL</text>
+    </g>
+</svg>
