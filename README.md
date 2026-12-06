@@ -164,8 +164,9 @@ A 4-player co-op FPS set in a frozen world, built in **Unreal Engine 5.8** with 
 
 <!-- LIVE:START -->
 <table>
-<tr><td>⚡ <b>AURORA Neural Rendering</b></td><td>Latest alpha <code>v0.8.15-alpha</code> · 2026-12-02</td></tr>
-<tr><td>🧩 <b>Blender Production MCP</b></td><td>Release <code>v0.10.0</code></td></tr>
+<tr><td>⚡ <b>AURORA Neural Rendering</b></td><td>Latest alpha <code>v0.8.15-alpha</code> · 2026-12-02 · 20 public releases</td></tr>
+<tr><td>🧩 <b>Blender Production MCP</b></td><td>Release <code>v0.9.0</code> · ★ 1 · last push 2026-11-09</td></tr>
+<tr><td>🛰️ <b>Latest public push</b></td><td><a href="https://github.com/DiegoArias32/aurora-actualizaciones">aurora-actualizaciones</a> · 2026-12-02</td></tr>
 </table>
 
 <sub>This block rewrites itself every 6 hours with GitHub Actions — <code>.github/scripts/update-live.mjs</code></sub>
