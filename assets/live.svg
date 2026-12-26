@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Live: AURORA NR v0.8.15-alpha · released 2026-12-02 · 20 public releases; Blender MCP v0.10.0 · ★ 4 · last push 2026-11-09; latest public push aurora-actualizaciones · 2026-12-02">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Live: AURORA NR v0.8.15-alpha · released 2026-12-02 · 20 public releases; Blender MCP v0.10.0 · ★ 4 · last push 2026-11-09; latest public push Arreglos-2901817 · 2026-12-26">
   <title>Live data from the GitHub API</title>
   <style>
     .type { transform-box: fill-box; transform-origin: left; transform: scaleX(0); }
@@ -12,7 +12,7 @@
   <path d="M1 51V18A17 17 0 0 1 18 1H1182A17 17 0 0 1 1199 18V51Z" fill="#181513"/>
   <line x1="0" y1="51" x2="1200" y2="51" stroke="#2C2723"/>
   <circle cx="34" cy="26" r="6" fill="#F5C44B"/><circle cx="56" cy="26" r="6" fill="#2C2723"/><circle cx="78" cy="26" r="6" fill="#2C2723"/>
-  <text x="600" y="31" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#A89E93" text-anchor="middle" letter-spacing="2">LIVE — DIEGOARIAS32 — UPDATED 2026-12-25 UTC</text>
+  <text x="600" y="31" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#A89E93" text-anchor="middle" letter-spacing="2">LIVE — DIEGOARIAS32 — UPDATED 2026-12-26 UTC</text>
   <clipPath id="c0"><rect class="type" style="animation: type 0.70s steps(20) 0.40s forwards" x="44" y="84" width="196" height="28"/></clipPath>
   <text clip-path="url(#c0)" x="44" y="104" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#F1ECE4"><tspan fill="#F5C44B">$</tspan> aurora-nr --latest</text>
   <clipPath id="c1"><rect class="type" style="animation: type 1.96s steps(56) 1.15s forwards" x="64" y="118" width="527" height="28"/></clipPath>
@@ -23,7 +23,7 @@
   <text clip-path="url(#c3)" x="64" y="206" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#D3CCC2">v0.10.0 · ★ 4 · last push 2026-11-09</text>
   <clipPath id="c4"><rect class="type" style="animation: type 0.74s steps(21) 3.40s forwards" x="44" y="220" width="205" height="28"/></clipPath>
   <text clip-path="url(#c4)" x="44" y="240" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#F1ECE4"><tspan fill="#F5C44B">$</tspan> git log --public -1</text>
-  <clipPath id="c5"><rect class="type" style="animation: type 1.23s steps(35) 4.15s forwards" x="64" y="254" width="334" height="28"/></clipPath>
-  <text clip-path="url(#c5)" x="64" y="274" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#D3CCC2">aurora-actualizaciones · 2026-12-02</text>
+  <clipPath id="c5"><rect class="type" style="animation: type 1.02s steps(29) 4.15s forwards" x="64" y="254" width="279" height="28"/></clipPath>
+  <text clip-path="url(#c5)" x="64" y="274" font-family="'Cascadia Code','SF Mono','JetBrains Mono',Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#D3CCC2">Arreglos-2901817 · 2026-12-26</text>
   <rect class="cur" x="44" y="294" width="10" height="18" fill="#F5C44B"/>
 </svg>
